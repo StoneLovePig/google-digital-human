@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Generated media & local recordings
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.srt
+*.ass
+ref_voice*
+indextts2_*
+flow_*
+lipsync_*
+preview_*
+qa_*
